@@ -4,13 +4,13 @@ Repositório de experimentos integrando **Streamlit** com aplicações de **Vis�
 
 ## Estrutura
 
-- \camera_teste.py\ — Teste básico de captura e exibição de vídeo no Streamlit.
-- \camera_teste_modelos.py\ — Testes aplicando modelos de visão computacional sobre o fluxo de câmera.
-- equirements.txt\ e \packages.txt\ — Dependências Python e pacotes de sistema (para deploy no Streamlit Cloud).
+- `camera_teste.py` — Teste básico de captura e exibição de vídeo no Streamlit.
+- `camera_teste_modelos.py` — Testes aplicando modelos de visão computacional sobre o fluxo de câmera.
+- `requirements.txt` e `packages.txt` — Dependências Python e pacotes de sistema (para deploy no Streamlit Cloud).
 
 ## Como executar
 
-\\ash
+```bash
 pip install -r requirements.txt
 streamlit run camera_teste.py
-\
+```
